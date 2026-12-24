@@ -1,0 +1,14 @@
+[
+    {
+        "date": "24-12-2026",
+        "category": "food",
+        "description": "team lunch",
+        "amount": 20000.0
+    },
+    {
+        "date": "24-12-2026",
+        "category": "food",
+        "description": "team lunch",
+        "amount": 25000.0
+    }
+]
